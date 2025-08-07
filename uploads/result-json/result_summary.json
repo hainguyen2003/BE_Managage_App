@@ -1,0 +1,28 @@
+{
+  "sessionId": 1746201205445,
+  "sessionCode": "MN01",
+  "subject": "TH011",
+  "date": "2025-05-02",
+  "students": [
+    {
+      "studentId": "SV001",
+      "name": "Nguyễn Văn A",
+      "score": 3.7
+    },
+    {
+      "studentId": "SV002",
+      "name": "Trần Thị B",
+      "score": 3.2
+    },
+    {
+      "studentId": "SV003",
+      "name": "Lê Văn C",
+      "score": 2.1
+    },
+    {
+      "studentId": "SV004",
+      "name": "Ngô Quỳnh Trang",
+      "score": 4.7
+    }
+  ]
+}
